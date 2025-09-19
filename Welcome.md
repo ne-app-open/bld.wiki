@@ -1,4 +1,4 @@
-# Welcome!
+# NeBuild Wiki
 
 This wiki groups tutorials and documentation on NeBuild.
 
